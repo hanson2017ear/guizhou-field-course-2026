@@ -1,0 +1,7 @@
+*.md text eol=lf
+*.csv -text
+*.vtt -text
+*.srt -text
+*.docx binary
+*.jpg binary
+*.mp4 binary
